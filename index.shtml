@@ -52,6 +52,25 @@ h3{
     
     <hr-->
 
+        <div class="row featurette">
+      <div class="col-md-7 order-md-2">
+        <h3 class="featurette-heading">2026-27 Rams<br><span class="text-muted">November 2026 -- Ice Hutch, Mount Vernon, NY</span></h3>
+		<p>
+<b>From left to right:</b>
+
+<i>(Sitting):</i> Sebastian Nazziola, Nico Lamano, Davis Chader, Lucas Sciarretta, Anthony Kulp, Calum Haslam (<b>C</b>), Seve Concepcion (<b>A</b>), Luke Lowe, Julian Melendez, Ian O'Brien, Pete Genesi (<b>Head Coach</b>)
+
+<i>(Standing):</i> Anthony DeMario (<b>Asst. Coach</b>), Conor Skelly, Kurt Beyler, Matthew Brents, Rory Gunn, Patrick Corcoran, Philip Dobkowski, Christian Soropoulos, Nicholas Thomas, Andrew Timmeny, Maxim Gubarev, Andrew Mola (<b>GM</b>), Alek Bergners<br>
+
+<i>Missing from photo:</i> Tommy Macina, Sacha Baysal, Dominic Kloucek, Mark Saradjian (<b>A</b>), Piotr Kszczot (<b>A</b>), Nathan Khichi, William Park</p>
+
+    </div>
+      <div class="col-md-5 order-md-1">
+      <a href="/alumni/2027FordhamHockeyTeamPicture.shtml"><img src="/images/team/2027FordhamHockeyTeamPicture_home.jpg" style="border: 0;" alt="2026-27 Fordham Rams" title="2026-27 Fordham Rams"></a>
+      </div>
+    </div>
+    <hr>
+
 
 <!--*************************END Space for the team pictures when posted at the top of the page*************************-->
 
@@ -212,8 +231,7 @@ h3{
 <!--Instagram Feed-->
       <div class="embedsocial-hashtag" data-ref="b8f4b956f096783fddac979ba69cb5a6b02aca45" ><a class="feed-powered-by-es" href="https://embedsocial.com/social-media-aggregator/" target="_blank" title="Powered by EmbedSocial">Powered by EmbedSocial<span>→</span></a></div><script>(function(d, s, id){var js; if (d.getElementById(id)) {return;} js = d.createElement(s); js.id = id; js.src = "https://embedsocial.com/cdn/ht.js"; d.getElementsByTagName("head")[0].appendChild(js);}(document, "script", "EmbedSocialHashtagScript"));</script>
     
-      <hr>
-      <!--hr class="featurette-divider"-->
+      <!--hr>
 
     <div class="row featurette">
       <div class="col-md-7 order-md-2">
@@ -231,7 +249,7 @@ h3{
       <div class="col-md-5 order-md-1">
       <a href="/alumni/2026FordhamHockeyTeamPicture.shtml"><img src="/images/team/2026FordhamHockeyTeamPicture_home.jpg" style="border: 0;" alt="2025-26 Fordham Rams" title="2025-26 Fordham Rams"></a>
       </div>
-    </div>
+    </div-->
 
     <hr>
 
